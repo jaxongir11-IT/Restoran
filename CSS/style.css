@@ -6,6 +6,16 @@ body {
 }
 
 /* Header Section */
+#header {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 765px;
+    background-image: 
+        linear-gradient(rgba(15, 23, 43, 0.9), rgba(15, 23, 43, 0.9)),
+        url(../img/epperoni-pizza-png-pizza-pepperoni-11563248691ecls6qyxtd.png) !important;
+}
+
 .header_section {
     display: flex;
     justify-content: space-between;
@@ -14,17 +24,25 @@ body {
 
 .header_section__box {
     display: flex;
-    gap: 10px;
+    gap: 10px;                 
 }
 
 .header_section__box i {
     font-size: 40px;
     padding: 18px 0;
+    color: orange;
+    cursor: pointer;
+}
+
+.header_section__box h1 {
+    color: orange;
+    cursor: pointer;
 }
 
 .header_ul {
     display: flex;
     gap: 20px;
+    padding: 15px 0;
 }
 
 .header_li {
@@ -35,6 +53,616 @@ body {
     color: #fff;
     cursor: pointer;
     text-decoration: none;
+    transition: color 1s;
 }
-/* Header Section */
 
+.header_ul .header_li a:hover {
+    color: orange;
+}
+
+.header_ul .active a {
+    color: orange;
+}
+
+.header_box {
+    display: flex;
+    gap: 20px;
+}
+
+.header_li button {
+    position: relative;
+    padding: 10px 20px;
+    bottom: 10px;
+    border: none;
+    background-color: orange;
+    color: #fff;
+    cursor: pointer;
+}
+
+.header_section__main {
+    display: flex;
+    gap: 170px;
+}
+
+.header_part__1 {
+    width: 650px;
+    padding: 150px 0 0 80px;
+}
+
+.header_part__1 span {
+    color: #fff;
+    font-family: cursive;
+    font-size: 55px;
+    font-weight: 600;
+}
+
+.header_part__1 p {
+    color: #fff;
+}
+
+.header_part__1 button {
+    padding: 10px 30px;
+    margin: 10px 0;
+    border: none;
+    background-color: orange;
+    color: #fff;
+    cursor: pointer;
+}
+
+.header_part__2 img {
+    width: 500px;
+    height: 500px;
+    padding: 70px 80px;
+}
+/* /Header Section */
+
+/* Main Section */
+#main {
+    margin-top: 100px;
+}
+
+.main_section__perface {
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 100px;
+}
+
+.perface_part {
+    width: 250px;
+    background-color: #fff;
+    padding: 20px 20px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12),
+              0 8px 10px -6px rgba(0, 0, 0, 0.08);
+}
+
+.perface_part i {
+    color: orange;
+    font-size: 45px;
+    display: block;
+    padding: 0 0 15px 0;
+}
+
+.perface_part span {
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.perface_part p {
+    color: grey;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.main_part {
+    display: flex;
+}
+
+.img_part__1 {
+    padding: 7px 0 7px 90px;
+}
+
+.img_part__1 img {
+    vertical-align: bottom;
+}
+
+.img_part__2 img {
+    vertical-align: top;
+}
+
+.img_part__2 {
+    padding: 7px 0 7px 190px;
+}
+
+.img-1 {
+    width: 300px;
+    height: 300px;
+    padding: 0 7px;
+}
+
+.img-2 {
+    width: 200px;
+    height: 200px;
+    padding: 0 7px;
+}
+
+.main_info {
+    width: 650px;
+    padding: 140px 50px;
+}
+
+.main_info > span {
+    font-family: 'Pacifico', cursive;
+    color: orange;
+}
+
+.main_info > a {
+    color: orange;
+}
+
+.main_info h1 {
+    font-family: sans-serif;
+    font-size: 40px;
+}
+
+.main_info i {
+    color: orange;
+}
+
+.main_info > p {
+    color: gray;
+}
+
+.main_word {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 80px 0 0;
+    position: relative;
+    right: 25px;
+}
+
+.main_experience {
+    display: flex;
+    margin: 5px 0;
+}
+
+.number {
+    font-size: 45px;
+    margin: 10px 10px 0 0;
+    font-weight: 600;
+    text-decoration: none;
+    color: orange;     
+}
+
+.transform {
+    transform: rotate(90deg);  
+    color: orange;   
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 30px;
+    padding: 10px 0 0 0;
+}
+
+.main_experience span {
+    font-weight: 100;
+    color: gray;
+}
+
+.main_experience p {
+    font-weight: 600;
+}
+
+.main_info button {
+    border: none;
+    background-color: orange;
+    padding: 15px 30px;
+    color: #fff;
+    cursor: pointer;
+    margin: 30px 0 0 0;
+}
+/* /Main Section */
+
+/* Service Section */ 
+#menu {
+    padding: 100px 0 0 0;
+}
+
+.menu_section__perface {
+    text-align: center;
+}
+
+.menu_section__perface > a {
+    color: orange;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.food {
+    font-family: 'Pacifico', cursive;
+    color: orange;
+    font-size: 20px;
+}
+
+.most {
+    font-weight: 600;
+    font-size: 40px;
+}
+
+.menu_perface__words {
+    display: flex;
+    padding: 50px 535px;
+    gap: 25px;
+}
+
+.perface {
+    display: flex;
+    gap: 10px;
+    text-align: start;
+}
+
+.perface i {
+    color: orange;
+    font-size: 50px;
+    padding: 10px 0;
+}
+
+.perface span {
+    color: gray;
+    font-weight: 100;
+}
+
+.perface p {
+    font-weight: 600;
+}
+
+.hr {
+    position: relative;
+    bottom: 60px;
+    left: 3px;
+}
+
+.hr a {
+    text-decoration: none;
+    color: orange;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.hr span {
+    color: gray;
+    position: relative;
+    bottom: 0.5px;
+}
+
+.menu_main {
+    display: flex;
+    gap: 50px;
+    padding: 0 200px;
+}
+
+.chicken_burger {
+    width: 550px;
+    display: flex;
+    gap: 20px;
+    padding: 0 0 20px 0;
+}
+
+.chicken_img img {
+    width: 100px;
+    height: 100px;
+}
+
+.burger_p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.burger_p p {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.p {
+    color: orange;
+}
+
+.burger span {
+    color: gray;
+}
+/* /Service Section */ 
+
+/* Page Section */
+#page {
+    padding: 100px 0 0 0;
+}
+
+.page_section {
+    display: flex;
+}
+
+.page_img {
+    background-image: url(../img/video.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 550px;
+    width: 60%;
+}
+
+.page_part {
+    background: rgba(255, 153, 0, 0.35);
+    padding: 15px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 220px 400px;
+}
+
+.page_i {
+    background: orange;
+    padding: 20px 15px;
+    border-radius: 50%;
+}
+
+.page_i i {
+    font-size: 50px;
+    cursor: pointer;
+}
+
+.page_form {
+    background-color: rgb(7, 1, 39);
+    width: 40%;
+    padding: 50px 0 0 70px;
+}
+
+.page_form__part {
+    padding: 20px 0;
+}
+
+.page_form__part input {
+    width: 200px;
+    margin: 0 10px 10px 0;
+    padding: 12px 15px;
+}
+ 
+.page_form__part select {
+    width: 234px;
+    margin: 0 10px 10px 0;
+    padding: 12px 15px;
+}
+
+.page_form__part textarea {
+    padding: 12px 16px;
+}
+
+.page_form__part textarea::placeholder {
+    font-size: 18px;
+}
+
+.page_form__part button {
+    padding: 12px 204px;
+    margin: 10px 0 0 0;
+    background-color: orange;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.page_span {
+    font-family: 'Pacifico', cursive;
+    color: orange;
+    font-size: 20px;
+}
+
+.page_p {
+    color: #fff;
+    font-family: cursive;
+    display: block;
+    font-size: 40px;
+    font-weight: 600;
+}
+/* /Page Section */
+
+/* Master Section */
+#chefs {
+    padding: 100px 0 0 0;
+}
+
+.chefs_section__perface {
+    text-align: center;
+}
+
+.chefs_section__perface a {
+    text-decoration: none;
+    color: orange;
+}
+
+.chefs_team {
+    font-family: 'Pacifico', cursive;
+    color: orange;
+    font-size: 20px;
+}
+
+.chefs_master {
+    display: block;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.chefs_cards {
+    display: flex;
+    gap: 40px;
+    padding: 50px 0 0 140px;  
+}
+
+.chefs_card {
+    background-color: #fff;
+    width: 280px;
+    height: 330px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.chefs_card img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    margin: 25px 0 0 30px;
+}
+
+.chefs_card p {
+    text-align: center;
+    padding: 10px 0 0 0;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.chefs_card span {
+    font-weight: 100;
+    font-size: 16px;
+    color: gray;
+}
+/* /Master Section */
+
+/* Clients Section */
+#clients {
+    padding: 100px 0 0 0;   
+}
+
+.clients_perface {
+    text-align: center;
+    padding: 0 0 50px 0;
+}
+
+.clients_perface a {
+    text-decoration: none;
+    color: orange;
+}
+
+.testimonial {
+    font-family: 'Pacifico', cursive;
+    color: orange;
+    font-size: 20px;
+}
+
+.perface_clients {
+    display: block;
+    font-weight: 600;
+    font-size: 40px;
+}
+
+.clients_section {
+    display: flex;
+    gap: 30px;
+    padding: 0 140px;
+}
+
+.clients_card {
+    background-color: #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+}
+
+.card_p {
+    color: orange;
+    font-size: 100px;
+    font-weight: 600;
+    box-sizing: border-box;
+}
+
+.span {
+    color: gray;
+    position: relative;
+    bottom: 40px;
+}
+
+.card_img {
+    display: flex;
+    gap: 20px;
+}
+
+.card_img img {
+    border-radius: 50%;
+    position: relative;
+    bottom: 10px;
+}
+
+.card_img p {
+    font-weight: 600;
+    font-size: 20px;
+    position: relative;
+    bottom: 5px;
+}
+
+.card_img span {
+    display: block;
+    font-weight: 100;
+    font-size: 18px;
+    padding: 5px 0;
+}
+
+.card {
+    background-color: orange;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+}
+
+.card_b {
+    color: #fff;
+    font-size: 100px;
+    font-weight: 600;
+    box-sizing: border-box;
+}
+
+.lorem {
+    color: rgb(228, 228, 228);
+    position: relative;
+    bottom: 40px;
+}
+
+.card_part {
+    display: flex;
+    gap: 20px;
+}
+
+.card_part img {
+    border-radius: 50%;
+    position: relative;
+    bottom: 10px;
+}
+
+.card_part p {
+    font-weight: 600;
+    font-size: 20px;
+    position: relative;
+    bottom: 5px;
+    color: #fff;
+}
+
+.card_part span {
+    display: block;
+    font-weight: 100;
+    font-size: 18px;
+    padding: 5px 0;
+    color: #fff;
+}
+
+.clients_nuqta {
+    text-align: center;
+    padding: 30px 0 0 0;
+}
+
+.n {
+    color: orange;
+    text-decoration: none;
+    font-size: 63px;
+    position: relative;
+    top: 16px;
+}
+/* /Clients Section */
+
+/* Footer Section */ 
+#contact {
+    padding: 100px 0 0 0;
+}
+
+
+/* /Footer Section */ 
